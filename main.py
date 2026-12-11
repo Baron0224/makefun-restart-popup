@@ -16,7 +16,6 @@ def main() -> None:
     output_path = os.path.join(output_dir, "entry.txt")
     with open(output_path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(LINE + "\n")
-    os.chmod(output_dir, 0o755)
     os.chmod(output_path, 0o644)
 
 
